@@ -2,10 +2,10 @@
   "series_id": "HALVING",
   "last_halving": "2024-04-20",
   "next_halving_est": "2028-03-01",
-  "days_since": 954,
-  "progress_pct": 67.6,
-  "months_since": 31.3,
+  "days_since": 956,
+  "progress_pct": 67.8,
+  "months_since": 31.4,
   "_meta": {
-    "generated_utc": "2026-11-30T21:55:35Z"
+    "generated_utc": "2026-12-02T06:29:42Z"
   }
 }
