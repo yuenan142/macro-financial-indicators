@@ -4,11 +4,6 @@
   "source": "alternative.me",
   "points": [
     {
-      "date": "2026-09-20",
-      "value": 71,
-      "label": "Greed"
-    },
-    {
       "date": "2026-09-21",
       "value": 70,
       "label": "Greed"
@@ -452,9 +447,14 @@
       "date": "2026-12-18",
       "value": 10,
       "label": "Extreme Fear"
+    },
+    {
+      "date": "2026-12-19",
+      "value": 12,
+      "label": "Extreme Fear"
     }
   ],
   "_meta": {
-    "generated_utc": "2026-12-18T15:34:33Z"
+    "generated_utc": "2026-12-19T14:51:29Z"
   }
 }
