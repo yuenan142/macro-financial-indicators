@@ -2,21 +2,17 @@
   "series_id": "RRP_SIGNAL",
   "description": "Arthur Hayes RRP Pipeline Signal — based on Fed O/N Reverse Repo exhaustion rate",
   "source": "FRED RRPONTSYD + Hayes liquidity framework",
-  "current_rrp_b": 0.468,
+  "current_rrp_b": 0.296,
   "peak_rrp_b": 2553.716,
   "peak_date": "2022-12-30",
-  "remaining_pct": 0.02,
-  "change_4w_b": 0.14,
-  "daily_drain_b": 0.0065,
+  "remaining_pct": 0.01,
+  "change_4w_b": -0.11,
+  "daily_drain_b": -0.0052,
   "phase": "🟠 停滞 / Stalling Near Zero",
   "phase_color": "#f97316",
   "signal": "警惕 / Alert — RRP基本耗尽，流动性拐点临近",
-  "detail": "RRP已降至 $0.5B（仅剩峰值 0.0%），且消耗速度放缓（4周 +0.1B）。Arthur Hayes理论认为这意味着流动性释放即将结束，市场可能面临回调压力。",
+  "detail": "RRP已降至 $0.3B（仅剩峰值 0.0%），且消耗速度放缓（4周 -0.1B）。Arthur Hayes理论认为这意味着流动性释放即将结束，市场可能面临回调压力。",
   "points": [
-    {
-      "date": "2026-08-11",
-      "value": 1.25
-    },
     {
       "date": "2026-08-12",
       "value": 0.725
@@ -372,9 +368,13 @@
     {
       "date": "2026-12-18",
       "value": 0.468
+    },
+    {
+      "date": "2026-12-21",
+      "value": 0.296
     }
   ],
   "_meta": {
-    "generated_utc": "2026-12-21T18:34:48Z"
+    "generated_utc": "2026-12-22T16:28:02Z"
   }
 }
