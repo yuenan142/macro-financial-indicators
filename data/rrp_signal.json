@@ -7,16 +7,12 @@
   "peak_date": "2022-12-30",
   "remaining_pct": 0.03,
   "change_4w_b": 0.55,
-  "daily_drain_b": 0.0261,
+  "daily_drain_b": 0.0262,
   "phase": "🔴 紧缩 / Tightening",
   "phase_color": "#f87171",
   "signal": "减仓 / Reduce — RRP回升，流动性收紧",
-  "detail": "RRP近4周上升 +0.5B，表明市场流动性正在被抽走（资金从风险资产回流至逆回购），这是明确的紧缩信号。当前RRP: $0.8B。",
+  "detail": "RRP近4周上升 +0.6B，表明市场流动性正在被抽走（资金从风险资产回流至逆回购），这是明确的紧缩信号。当前RRP: $0.8B。",
   "points": [
-    {
-      "date": "2026-08-17",
-      "value": 0.255
-    },
     {
       "date": "2026-08-18",
       "value": 0.155
@@ -372,9 +368,13 @@
     {
       "date": "2026-12-24",
       "value": 0.85
+    },
+    {
+      "date": "2026-12-28",
+      "value": 0.85
     }
   ],
   "_meta": {
-    "generated_utc": "2026-12-27T15:50:27Z"
+    "generated_utc": "2026-12-28T19:43:18Z"
   }
 }
