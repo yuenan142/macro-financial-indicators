@@ -4,12 +4,12 @@
   "source": "CoinGecko API /api/v3/global",
   "points": [
     {
-      "date": "2026-12-28",
-      "value": 242743975176.11
+      "date": "2026-12-29",
+      "value": 242785708603.21
     }
   ],
-  "updated_at": "2026-12-28T19:43:16Z",
+  "updated_at": "2026-12-29T16:56:09Z",
   "_meta": {
-    "generated_utc": "2026-12-28T19:43:16Z"
+    "generated_utc": "2026-12-29T16:56:09Z"
   }
 }
